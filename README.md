@@ -1,12 +1,10 @@
-# Agent-driven citrus harvesting robot with spectral perception and low-damage picking
+# 基于 Agent 决策的光谱感知与低损伤柑橘采摘机器人
 
-**基于 Agent 决策的光谱感知与低损伤柑橘采摘机器人**
-
-🏆 **First Prize · 中南地区赛一等奖** &nbsp; | &nbsp; **Team Leader · 队长**
+**Agent-driven citrus harvesting robot with spectral perception and low-damage picking**
 
 2026 Chinese Collegiate Computer Design Competition  
 Central-South Regional Competition · Artificial Intelligence Application Track  
-2026 年中国大学生计算机设计大赛中南地区赛 · 人工智能应用赛道
+2026 年中国大学生计算机设计大赛中南地区赛 · 人工智能应用赛道 · 一等奖
 
 [Hardware · 硬件结构](#hardware) · [Architecture · 系统架构](#architecture) · [Workflow · 采摘流程](#workflow)
 
@@ -50,8 +48,3 @@ The robot ranks detected fruit, approaches a target and measures its sugar conte
 机器人对候选柑橘排序，靠近目标并检测糖度。糖度高于阈值时执行采摘，否则跳过当前果实。遇到目标丢失或光谱信号波动等情况时，Agent 可根据异常类型调整姿态、重新尝试或跳过目标。
 
 ![Picking decisions and recovery steps · 采摘决策与异常处理流程](流程图.png)
-
----
-
-This repository contains the project overview and diagrams only.  
-本仓库仅用于项目展示，包含项目介绍与图示。
